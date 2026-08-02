@@ -79,7 +79,6 @@ Listings are free. Verification confirms that a project has reviewed and approve
 | YouTube | [@blockspot-io](https://www.youtube.com/@blockspot-io) |
 | Telegram | [blockspot_io](https://telegram.me/blockspot_io) |
 | Telegram (announcements) | [blockspot_ann](https://telegram.me/blockspot_ann) |
-| Reddit | [r/Blockspot](https://www.reddit.com/r/Blockspot/) |
 | Medium | [@blockspot_io](https://medium.com/@blockspot_io) |
 | Facebook | [BlockspotBV](https://www.facebook.com/BlockspotBV) |
 | Instagram | [blockspot.io](https://www.instagram.com/blockspot.io/) |
