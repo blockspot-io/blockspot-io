@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.svg">
-  <img src="assets/logo-dark-blue.svg" alt="Blockspot.io" width="420">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blockspot-io/blockspot-io/main/assets/logo-white.svg">
+  <img src="https://raw.githubusercontent.com/blockspot-io/blockspot-io/main/assets/logo-dark-blue.svg" alt="Blockspot.io" width="420">
 </picture>
 
 **The independent cryptocurrency data platform**
