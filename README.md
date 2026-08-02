@@ -48,6 +48,7 @@ Blockspot.io is operated by Blockspot B.V. in the Netherlands.
 | [Top gainers and losers](https://blockspot.io/top-gainers-losers/) | Biggest 24h movers |
 | [Trending leaderboard](https://blockspot.io/trending/) | Community-voted coin rankings |
 | [Recently listed coins](https://blockspot.io/recently-listed-coins/) | Newest additions to the database |
+| [Dead coins](https://blockspot.io/dead-coins/) | Projects that are no longer active |
 | [Crypto events calendar](https://blockspot.io/events/) | Upcoming conferences and industry events |
 
 ## Get listed
