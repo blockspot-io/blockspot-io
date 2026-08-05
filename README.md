@@ -29,7 +29,7 @@ Blockspot.io is operated by Blockspot B.V. in the Netherlands.
 
 | | Coverage | Browse |
 |---|---|---|
-| **Coins & tokens** | 57,000+ | [blockspot.io/coin](https://blockspot.io/coin/) |
+| **Coins & tokens** | 58,000+ | [blockspot.io/coin](https://blockspot.io/coin/) |
 | **Crypto exchanges** | 2,100+ | [blockspot.io/exchange](https://blockspot.io/exchange/) |
 | **Crypto wallets** | 270+ | [blockspot.io/wallet](https://blockspot.io/wallet/) |
 | **Blockchain companies** | 380+ | [blockspot.io/company](https://blockspot.io/company/) |
@@ -58,9 +58,9 @@ Listings are free. Verification confirms that a project has reviewed and approve
 | | |
 |---|---|
 | **Submit a coin** (free) | [portal.blockspot.io/submit-coin](https://portal.blockspot.io/submit-coin) |
-| **Submit an exchange** | [blockspot.io/exchange-pricing](https://blockspot.io/exchange-pricing/) |
-| **Submit a wallet** | [blockspot.io/wallet-pricing](https://blockspot.io/wallet-pricing/) |
-| **Submit a company** | [blockspot.io/pricing](https://blockspot.io/pricing/) |
+| **Submit an exchange** | [blockspot.io/submit-crypto-exchange](https://blockspot.io/submit-crypto-exchange/) |
+| **Submit a wallet** | [blockspot.io/submit-crypto-wallet](https://blockspot.io/submit-crypto-wallet/) |
+| **Submit a company** | [blockspot.io/submit-crypto-company](https://blockspot.io/submit-crypto-company/) |
 | **Submit a press release** | [blockspot.io/submit-press-release](https://blockspot.io/submit-press-release/) |
 | **Claim and verify a listing** | [blockspot.io/verified](https://blockspot.io/verified/) |
 
